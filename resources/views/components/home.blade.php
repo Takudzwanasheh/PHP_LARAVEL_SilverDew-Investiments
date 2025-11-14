@@ -1,0 +1,11 @@
+<div>
+    <div>
+        <x-image-bg>
+               <x-navgation>
+                   <x-home-section>
+                       <x-about-card/>
+                   </x-home-section>
+               </x-navgation>
+           </x-image-bg>
+    </div>
+</div>
